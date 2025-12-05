@@ -1,0 +1,114 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* African-inspired warm palette */
+    --background: 30 15% 98%;
+    --foreground: 20 15% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 20 15% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 20 15% 15%;
+
+    /* Terracotta primary */
+    --primary: 15 65% 55%;
+    --primary-foreground: 0 0% 100%;
+    
+    /* Warm sand secondary */
+    --secondary: 35 45% 88%;
+    --secondary-foreground: 20 15% 15%;
+
+    /* Muted earth tones */
+    --muted: 35 25% 92%;
+    --muted-foreground: 20 8% 45%;
+
+    /* Emerald accent */
+    --accent: 155 50% 45%;
+    --accent-foreground: 0 0% 100%;
+
+    /* Gold highlight */
+    --gold: 45 85% 55%;
+    --gold-foreground: 20 15% 15%;
+
+    --destructive: 0 70% 55%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 35 20% 88%;
+    --input: 35 20% 88%;
+    --ring: 15 65% 55%;
+
+    --radius: 0.75rem;
+
+    /* Gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(15 65% 55%), hsl(25 75% 60%));
+    --gradient-card: linear-gradient(180deg, hsl(0 0% 100%), hsl(35 25% 97%));
+    --gradient-accent: linear-gradient(135deg, hsl(155 50% 45%), hsl(175 55% 50%));
+
+    /* Shadows */
+    --shadow-soft: 0 4px 20px -4px hsl(20 15% 15% / 0.08);
+    --shadow-medium: 0 8px 30px -6px hsl(20 15% 15% / 0.12);
+    --shadow-strong: 0 20px 60px -12px hsl(15 65% 55% / 0.25);
+
+    /* Animation */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .dark {
+    --background: 20 20% 8%;
+    --foreground: 35 15% 95%;
+
+    --card: 20 18% 12%;
+    --card-foreground: 35 15% 95%;
+
+    --popover: 20 18% 12%;
+    --popover-foreground: 35 15% 95%;
+
+    --primary: 15 70% 60%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 25 15% 18%;
+    --secondary-foreground: 35 15% 95%;
+
+    --muted: 25 12% 16%;
+    --muted-foreground: 35 8% 65%;
+
+    --accent: 155 50% 50%;
+    --accent-foreground: 0 0% 100%;
+
+    --gold: 45 85% 60%;
+    --gold-foreground: 20 15% 15%;
+
+    --destructive: 0 65% 55%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 25 15% 20%;
+    --input: 25 15% 20%;
+    --ring: 15 70% 60%;
+
+    --gradient-hero: linear-gradient(135deg, hsl(15 70% 60%), hsl(25 75% 65%));
+    --gradient-card: linear-gradient(180deg, hsl(20 18% 12%), hsl(25 15% 14%));
+    --gradient-accent: linear-gradient(135deg, hsl(155 50% 50%), hsl(175 55% 55%));
+
+    --shadow-soft: 0 4px 20px -4px hsl(0 0% 0% / 0.3);
+    --shadow-medium: 0 8px 30px -6px hsl(0 0% 0% / 0.4);
+    --shadow-strong: 0 20px 60px -12px hsl(15 70% 60% / 0.35);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
